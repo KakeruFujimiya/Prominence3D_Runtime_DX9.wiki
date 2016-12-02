@@ -1,5 +1,3 @@
-# Prominence3Dランタイムライブラリ（for DirectX9）
-
 Prominence3Dで作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
 現在β版で、再現率は90％程度です。
 
