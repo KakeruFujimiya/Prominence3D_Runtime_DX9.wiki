@@ -1,6 +1,6 @@
 # Prominence3Dランタイムライブラリ（for DirectX9）
 
-Prominence3Dで作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。
+Prominence3Dで作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
 現在β版で、再現率は90％程度です。
 
 ***
@@ -34,25 +34,24 @@ DLLフォルダの中の任意のフォルダ内にある「P3D_DLL.dll」を、
 
 ### ④プログラム
 
-プログラムのどこかにか次のように書きます。
-#pragma comment(lib,"P3D_DLL.lib")
+プログラムのどこかにか次のように書きます。<br>
+`#pragma comment(lib,"P3D_DLL.lib")`<br>
 もちろん、プロジェクトの設定の方に書いても構いません。
+<br>
+<br>
+<br>
+エフェクトを表示したいところでP3DEngine.hをインクルードしインクルードし、どP3DEngine型のポインタを用意します。<br>
+`#include "P3DEngine.h"`<br>
+`P3DEngine* pP3D;`<br>
+<br>
+<br>
 
-
-エフェクトを表示したいところでP3DEngine.hをインクルードしインクルードし、どP3DEngine型のポインタを用意します。
-
-`#include "P3DEngine.h"`
-
-`P3DEngine* pP3D;`
-
-
-初期化用データを用意し、P3DEngineオブジェクトを作成します。
-
-`P3DInitData data;`
-`data.pDevice = pDevice;`
-`pP3D = new P3DEngine(data);`
-P3DInitDataのメンバは他にもありますが他にもありますが、最低限pDeviceでにDirect3Dのデバイスオブジェクトを渡してください。
-
-
-使いたいエフェクトファイルをロードします。
+初期化用データを用意し、P3DEngineオブジェクトを作成します。<br>
+`P3DInitData data;`<br>
+`data.pDevice = pDevice;`<br>
+`pP3D = new P3DEngine(data);`<br>
+P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3Dのデバイスオブジェクトを渡してください。<br>
+<br>
+<br>
+使いたいエフェクトファイルをロードします。<br>
 pP3D
