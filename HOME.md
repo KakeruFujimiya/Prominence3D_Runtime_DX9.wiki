@@ -10,13 +10,14 @@ Prominence3Dで作成した３Ｄゲームエフェクトを、DirectX9で簡単
 Prominence3Dでエフェクトを作成し、メニューの「ファイル」⇒「バイナリ書き出し」を選択します。<br>
 「*.p3b」ファイルと、使用している素材ファイルが出力されるので出力されるので、表示したいプログラムのフォルダに移動させてください。<br>
 
-※バイナリ書き出しを行うには行うには、Prominence3Dのバージョンが1.7以上で、シリアルナンバーを購入しアクティベートしてある必要があります。<br>
+※バイナリ書き出しを行うには行うには、Prominence3Dのバージョンが1.7以上で、シリアルナンバーを購入し<br>
+　アクティベートしてある必要があります。<br>
 ※「*.p3b」ファイルと使用している素材ファイルは同じ場所に置いてください。<br>
 ※テクスチャのサイズが２の乗数になっていないと２の乗数になっていないと、正しく表示されないことがあります。<br>
 <br>
 <br>
 ### ②ライブラリをダウンロード
-https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9へ行き、ライブラリをクローンします。<br>
+[https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9)　へ行き、ライブラリをクローンします。<br>
 Githubが分からない人は下図を参考にDownloadボタンを押してダウンロードしてください。<br>
 <br>
 <br>
@@ -41,6 +42,7 @@ DLLフォルダの中の任意のフォルダ内にある「P3D_DLL.dll」を、
 <br>
 エフェクトを表示したいところでP3DEngine.hをインクルードしインクルードし、どP3DEngine型のポインタを用意します。<br>
 `#include "P3DEngine.h"`<br>
+<br>
 `P3DEngine* pP3D;`<br>
 <br>
 <br>
