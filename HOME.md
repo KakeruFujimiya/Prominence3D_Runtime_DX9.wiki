@@ -22,10 +22,9 @@ Githubが分からない人は下図を参考にダウンロードしてくだ�
 <br>
 <br>
 ### ③ライブラリを配置
-「P3DEngine.h」と「P3D_DLL.lib」を、表示したいプログラムのフォルダにコピーします。<br>
-（もちろん別の場所においてパスを指定してもＯＫ）<br>
+「P3DEngine.h」「P3DEngine.lib」「P3DEngine.cfx」を、表示したいプログラムのフォルダにコピーします。<br>
 <br>
-DLLフォルダの中の任意のフォルダ内にある「P3D_DLL.dll」を、<br>
+DLLフォルダの中の任意のフォルダ内にある「P3DEngine.dll」を、<br>
 表示したいプログラムの実行ファイルがあるフォルダ（DebugとかReleaseとか）にコピーします。<br>
 <br>
 どのDLLを使うかは、表示したいプログラムのランタイムライブラリの設定によって変わります。<br>
@@ -36,7 +35,7 @@ DLLフォルダの中の任意のフォルダ内にある「P3D_DLL.dll」を、
 ### ④プログラム
 
 プログラムのどこかに次のように書きます。<br>
-`#pragma comment(lib,"P3D_DLL.lib")`<br>
+`#pragma comment(lib,"P3DEngine.lib")`<br>
 もちろん、プロジェクトの設定の方に書いても構いません。
 <br>
 <br>
