@@ -1,8 +1,8 @@
 # Prominence3Dランタイムライブラリ（for DirectX9）
 Copyright©  藤宮翔流 All Rights Reserved.
-<br><br><br>
+<br><br>
 ## 概要
-Prominence3Dで作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
+[Prominence3D](http://game-hikidashi.com/prominence3d/)で作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
 現在β版で、再現率は90％程度です。
 <br>
 <br>
