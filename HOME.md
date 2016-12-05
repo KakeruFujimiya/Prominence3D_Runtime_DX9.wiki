@@ -69,12 +69,27 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 <br>
 <br>
 あとは、任意のタイミングでエフェクトを発生させます。<br>
-`pP3D->Add("爆発.p3b", D3DXVECTOR3(0, 0, 0));`<br>
-第一引数はファイル名、第二引数はエフェクトを出したい位置です。<br>
+`pP3D->Add("爆発.p3b", D3DXVECTOR3(0, 0, 0),　FALSE);`<br>
+第一引数はファイル名、第二引数はエフェクトを出したい位置、第三引数はループフラグです。<br>
+たき火や煙突の煙のように、常に出し続けたい場合はループフラグをTRUEにしてください。<br>
+ループフラグは省略可能です。（省略時はFALSE）<br>
 <br>
-また、向きやサイズを変えたい場合は、第二引数を行列にすることもできます。<br>
-`D3DXMATRIX m, mT, mR;`<br>
-`D3DXMatrixTranslation(&mT, 5, 0, 0);`<br>
-`D3DXMatrixRotationY(&mR, D3DXToRadian(45));`<br>
-`m = mR * mT;`<br>
-`pP3D->Add("魔法.p3b", m);`<br>
+<br>
+<br>
+表示中のエフェクトを移動、回転、拡大縮小したい場合は次のとおり。<br>
+<br>
+まず、Add関数の戻り値をP3DEffect型のポインタで受け取ります。<br>
+`P3DEffect*  pEffect = NULL;`<br>
+`pEffect = pP3D->Add("爆発.p3b", D3DXVECTOR3(0, 0, 0));`<br>
+<br>
+その後、次の記述で変形できます。<br>
+`pP3D->SetTranslation(pEffect, D3DXVECTOR3(5, 0, 0));   //X方向に5移動`<br>
+`pP3D->SetRotation(pEffect, D3DXVECTOR3(0, 3.14f, 0));  //Y軸で3.14ラジアン回転`<br>
+`pP3D->SetScaling(pEffect, D3DXVECTOR3(2, 2, 2));       //全方向に2倍`<br>
+<br>
+これらの処理は、すでに再生が終わっているエフェクトに関しては無効となります。<br>
+エフェクトが再生中かどうかは次の記述で確認できます。<br>
+<br>
+`pP3D->IsPlayng(pEffect)`<br>
+戻り値がTRUEなら再生中、FALSEならまだ再生されてないか、再生が終わったことを意味します。<br><br>
+
