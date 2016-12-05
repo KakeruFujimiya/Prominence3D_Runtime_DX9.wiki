@@ -1,10 +1,12 @@
 # Prominence3Dランタイムライブラリ（for DirectX9）
-
+Copyright©  藤宮翔流 All Rights Reserved.
+<br><br><br>
+## 概要
 Prominence3Dで作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
 現在β版で、再現率は90％程度です。
-
-
-## 使い方
+<br>
+<br>
+## 使用手順
 
 ### ①エフェクトファイルを用意する
 Prominence3Dでエフェクトを作成し、メニューの「ファイル」⇒「バイナリ書き出し」を選択します。<br>
@@ -92,4 +94,10 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 <br>
 `pP3D->IsPlayng(pEffect)`<br>
 戻り値がTRUEなら再生中、FALSEならまだ再生されてないか、再生が終わったことを意味します。<br><br>
-
+<br>
+## リファレンス
+詳細な使用方法は、P3DEngine.hのコメントをご覧ください。<br>
+<br>
+<br>
+## サンプルプログラム
+ダウンロードしたファイル内に、サンプルのプロジェクトが含まれています。
