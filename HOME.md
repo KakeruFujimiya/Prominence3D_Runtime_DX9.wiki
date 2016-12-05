@@ -17,15 +17,16 @@ Prominence3Dでエフェクトを作成し、メニューの「ファイル」�
 <br>
 <br>
 ### ②ライブラリをダウンロード
-[https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9)　へ行き、ライブラリをクローンします。<br>
-Githubが分からない人は下図を参考にダウンロードしてください。<br>
+[https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9)　へ行き、必要なファイルをダウンロードします。<br>
+![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_download-1.png)<br>
 <br>
 <br>
 ### ③ライブラリを配置
-「P3DEngine.h」「P3DEngine.lib」「P3DEngine.cfx」を、表示したいプログラムのフォルダにコピーします。<br>
+ダウンロードしたZipファイルを解凍し、**「P3DEngine.h」「P3DEngine.lib」「P3DEngine.cfx」**を、<br>
+表示したいプログラムのフォルダにコピーします。<br>
 <br>
-DLLフォルダの中の任意のフォルダ内にある「P3DEngine.dll」を、<br>
-表示したいプログラムの実行ファイルがあるフォルダ（DebugとかReleaseとか）にコピーします。<br>
+DLLフォルダの中の任意のフォルダ内にある**「P3DEngine.dll」**を、<br>
+表示したいプログラムの**実行ファイルがあるフォルダ**（DebugとかReleaseとか）にコピーします。<br>
 <br>
 どのDLLを使うかは、表示したいプログラムのランタイムライブラリの設定によって変わります。<br>
 <br>
