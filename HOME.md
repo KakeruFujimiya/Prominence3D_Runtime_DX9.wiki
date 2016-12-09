@@ -112,4 +112,5 @@ Issuesページに投稿してください。<br>
 （※投稿するにはGithubアカウントが必要です）<br>
 <br>
 人に見られたくない情報がある場合は作者サイトのお問い合わせフォームからご連絡ください。<br>
-藤宮翔流のひきだし[http://game-hikidashi.com](http://game-hikidashi.com)
+藤宮翔流のひきだし[http://game-hikidashi.com](http://game-hikidashi.com)<br>
+<br>
