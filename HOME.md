@@ -33,6 +33,7 @@ DLLフォルダの中の任意のフォルダ内にある**「P3DEngine.dll」**
 <br>
 どのDLLを使うかは、表示したいプログラムのランタイムライブラリの設定によって変わります。<br>
 <br>
+![ランタイム設定](http://game-hikidashi.com/wp-content/uploads/2016/12/dialog.png)<br>
 プロジェクトのプロパティを開いて、「構成プロパティ」⇒「C/C++」⇒「コード生成」⇒「ランタイムライブラリ」<br>
 <br>
 <br>
