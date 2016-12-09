@@ -72,7 +72,7 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 <br>
 <br>
 あとは、任意のタイミングでエフェクトを発生させます。<br>
-`pP3D->Add("爆発.p3b", D3DXVECTOR3(0, 0, 0),　FALSE);`<br>
+`pP3D->Play("爆発.p3b", D3DXVECTOR3(0, 0, 0),　FALSE);`<br>
 第一引数はファイル名、第二引数はエフェクトを出したい位置、第三引数はループフラグです。<br>
 たき火や煙突の煙のように、常に出し続けたい場合はループフラグをTRUEにしてください。<br>
 ループフラグは省略可能です。（省略時はFALSE）<br>
@@ -81,9 +81,9 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 <br>
 表示中のエフェクトを移動、回転、拡大縮小したい場合は次のとおり。<br>
 <br>
-まず、Add関数の戻り値をP3DEffect型のポインタで受け取ります。<br>
+まず、Play関数の戻り値をP3DEffect型のポインタで受け取ります。<br>
 `P3DEffect*  pEffect = NULL;`<br>
-`pEffect = pP3D->Add("爆発.p3b", D3DXVECTOR3(0, 0, 0));`<br>
+`pEffect = pP3D->Play("爆発.p3b", D3DXVECTOR3(0, 0, 0));`<br>
 <br>
 その後、次の記述で変形できます。<br>
 `pP3D->SetTranslation(pEffect, D3DXVECTOR3(5, 0, 0));   //X方向に5移動`<br>
