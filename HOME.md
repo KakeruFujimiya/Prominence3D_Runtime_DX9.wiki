@@ -3,8 +3,8 @@ Copyright©  藤宮翔流 All Rights Reserved.
 <br><br>
 ## 概要
 [Prominence3D](http://game-hikidashi.com/prominence3d/)で作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
-現在β版で、再現率は90％程度です。<br>
-![スクリーンショット](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_sample-1.png)<br>
+現在β版で、不具合等あると思います。<br>
+![スクリーンショット](http://game-hikidashi.com/wp-content/uploads/2016/12/prm3D_RuntimeSample.png)<br>
 <br>
 <br>
 ## 使用手順
