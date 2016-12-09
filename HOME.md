@@ -103,4 +103,13 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 <br>
 <br>
 ## サンプルプログラム
-ダウンロードしたファイル内に、サンプルのプロジェクトが含まれています。
+ダウンロードしたファイル内に、サンプルのプロジェクトが含まれています。<br>
+<br>
+<br>
+## お問い合わせ
+Issuesページに投稿してください。<br>
+[https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9/issues](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9/issues)<br>
+（※投稿するにはGithubアカウントが必要です）<br>
+<br>
+人に見られたくない情報がある場合は作者サイトのお問い合わせフォームからご連絡ください。<br>
+藤宮翔流のひきだし[http://game-hikidashi.com](http://game-hikidashi.com)
