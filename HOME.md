@@ -88,7 +88,7 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 `pEffect = pP3D->Play("爆発.p3b", D3DXVECTOR3(0, 0, 0));`<br>
 <br>
 その後、次の記述で変形できます。<br>
-`pP3D->SetTranslation(pEffect, D3DXVECTOR3(5, 0, 0));   //X方向に5移動`<br>
+`pP3D->SetTranslation(pEffect, D3DXVECTOR3(5, 0, 0));   //(5,0,0)の位置に移動`<br>
 `pP3D->SetRotation(pEffect, D3DXVECTOR3(0, 3.14f, 0));  //Y軸で3.14ラジアン回転`<br>
 `pP3D->SetScaling(pEffect, D3DXVECTOR3(2, 2, 2));       //全方向に2倍`<br>
 <br>
