@@ -13,7 +13,7 @@ Copyright©  藤宮翔流 All Rights Reserved.
 Prominence3Dでエフェクトを作成し、メニューの「ファイル」⇒「バイナリ書き出し」を選択します。<br>
 「*.p3b」ファイルと、使用している素材ファイルが出力されるので、表示したいプログラムのフォルダに移動させてください。<br>
 
-※バイナリ書き出しを行うには行うには、Prominence3Dのバージョンが1.7以上で、<br>
+※バイナリ書き出しを行うには行うには、Prominence3Dのバージョンが1.7.1以上で、<br>
 　シリアルナンバーを購入してアクティベートしてある必要があります。<br>
 　　（ただし、サンプルプログラムのAssetsフォルダにサンプルデータが4つあるので、<br>
 　　　そちらを使って動作検証することができます。）<br>
@@ -27,12 +27,8 @@ Prominence3Dでエフェクトを作成し、メニューの「ファイル」�
 <br>
 <br>
 ### ③ライブラリを配置
-ダウンロードしたZipファイルを解凍し、**「P3DEngine.h」「P3DEngine.lib」「P3DEngine.cfx」**を、<br>
+ダウンロードしたZipファイルを解凍し、**「P3DEngine.h」「P3DEngine.lib」「P3DEngineD.lib」「P3DEngine.cfx」**を、<br>
 表示したいプログラムのフォルダにコピーします。<br>
-<br>
-DLLフォルダの中のDebugまたはReleaseフォルダ内にある**「P3DEngine.dll」**を、<br>
-表示したいプログラムの**実行ファイルがあるフォルダ**（DebugとかReleaseとか）にコピーします。<br>
-どちらのDLLを使うかは、ビルドの設定に合わせてください。<br>
 <br>
 <br>
 ### ④ランタイムライブラリの設定
@@ -46,7 +42,11 @@ VisualStudioでプロジェクトのプロパティを開いて、「構成プ�
 ### ⑤プログラム
 
 プログラムのどこかに次のように書きます。<br>
-`#pragma comment(lib,"P3DEngine.lib")`<br>
+`#if _DEBUG`<br>
+`#pragma comment(lib, "P3DEngineD.lib")`<br>
+`#else`<br>
+`#pragma comment(lib, "P3DEngine.lib")`<br>
+`#endif`<br>
 もちろん、プロジェクトの設定の方に書いても構いません。
 <br>
 <br>
@@ -104,7 +104,7 @@ P3DInitDataのメンバは他にもありますが、最低限pDeviceにDirect3D
 戻り値がTRUEなら再生中、FALSEならまだ再生されてないか、再生が終わったことを意味します。<br><br>
 <br>
 ## リファレンス
-詳細な使用方法は、P3DEngine.hのコメントをご覧ください。<br>
+詳細な使用方法は、P3DEngine.hのコメントおよび、サンプルプログラムをご覧ください。<br>
 <br>
 <br>
 ## サンプルプログラム
