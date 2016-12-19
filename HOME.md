@@ -16,24 +16,24 @@ Prominence3Dでエフェクトを作成し、メニューの「ファイル」�
 ※バイナリ書き出しを行うには行うには、Prominence3Dのバージョンが1.7.1以上で、<br>
 　シリアルナンバーを購入してアクティベートしてある必要があります。<br>
 　　（ただし、サンプルプログラムのAssetsフォルダにサンプルデータが4つあるので、<br>
-　　　そちらを使って動作検証することができます。）<br>
-※「*.p3b」ファイルと使用している素材ファイルは、同じ場所に置いてください。<br>
+　　　そちらを使って動作検証することができます。）<br><br>
+※「*.p3b」ファイルと使用している素材ファイルは、同じ場所に置いてください。<br><br>
 ※テクスチャのサイズが２の乗数になっていないと、正しく表示されないことがあります。<br>
 <br>
 <br>
 ### ②ライブラリをダウンロード
-[https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9)　へ行き、必要なファイルをダウンロードします。<br>
+[https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9)へ行き、<br>必要なファイルをダウンロードします。<br>
 ![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_download-1.png)<br>
 <br>
 <br>
 ### ③ライブラリを配置
-ダウンロードしたZipファイルを解凍し、**「P3DEngine.h」「P3DEngine.lib」「P3DEngineD.lib」「P3DEngine.cfx」**を、<br>
+ダウンロードしたZipファイルを解凍し、<br>**「P3DEngine.h」「P3DEngine.lib」「P3DEngineD.lib」「P3DEngine.cfx」**を、<br>
 表示したいプログラムのフォルダにコピーします。<br>
 <br>
 <br>
 ### ④ランタイムライブラリの設定
-VisualStudioでプロジェクトのプロパティを開いて、「構成プロパティ」⇒「C/C++」⇒「コード生成」⇒「ランタイムライブラリ」の項目を<br>
-デバッグの場合は**マルチスレッドデバッグ(/MTd)**<br>
+VisualStudioでプロジェクトのプロパティを開いて、<br>「構成プロパティ」⇒「C/C++」⇒「コード生成」⇒「ランタイムライブラリ」の項目を<br>
+デバッグの場合は**マルチスレッドデバッグ(/MTd)**
 リリースの場合は**マルチスレッド(/MT)**に設定してください。<br>
 ![ランタイム設定](http://game-hikidashi.com/wp-content/uploads/2016/12/rtl.png)<br>
 
