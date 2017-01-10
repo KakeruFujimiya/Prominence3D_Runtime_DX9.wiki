@@ -5,8 +5,11 @@ Copyright©  藤宮翔流 All Rights Reserved.
 [Prominence3D](http://game-hikidashi.com/prominence3d/)で作成した３Ｄゲームエフェクトを、DirectX9で簡単に表示するためのライブラリです。<br>
 現在β版で、不具合等あると思います。<br>
 ![スクリーンショット](http://game-hikidashi.com/wp-content/uploads/2016/12/prm3D_RuntimeSample.png)<br>
-<br>
-<br>
+<br><br>
+## バージョン
+Ver.1.0.0<br>
+Prominence3D Ver1.7.3以降で作成したエフェクトファイルに対応<br>
+<br><br>
 ## 使用手順
 
 ### ①エフェクトファイルを用意する
