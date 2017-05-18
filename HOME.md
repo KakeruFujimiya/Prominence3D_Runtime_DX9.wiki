@@ -26,7 +26,8 @@ Prominence3Dでエフェクトを作成し、メニューの「ファイル」�
 <br>
 ### ②ライブラリをダウンロード
 [https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9](https://github.com/KakeruFujimiya/Prominence3D_Runtime_DX9)へ行き、<br>必要なファイルをダウンロードします。<br>
-![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_download-1.png)<br>
+※VisualStudio2013や2015をお使いの場合はブランチを切り替えてください。<br>
+![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2017/05/ss_download-1.png)<br>
 <br>
 <br>
 ### ③ライブラリを配置
