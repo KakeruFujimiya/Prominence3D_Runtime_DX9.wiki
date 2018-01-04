@@ -32,7 +32,7 @@ Prominence3Dでエフェクトを作成し、メニューの「ファイル」�
 <br>
 ### ③ライブラリを配置
 ダウンロードしたZipファイルを解凍し、<br>
-**　「P3DEngine.h」「P3DEngine.lib」「P3DEngineD.lib」「P3DEngine.cfx」**を、<br>
+**「P3DEngine.h」「P3DEngine.lib」「P3DEngineD.lib」「P3DEngine.cfx」**を、<br>
 表示したいプログラムのフォルダにコピーします。<br>
 <br>
 <br>
